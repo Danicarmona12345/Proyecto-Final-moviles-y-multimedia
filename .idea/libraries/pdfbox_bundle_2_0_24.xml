@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="pdfbox-bundle-2.0.24">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/conectores/pdfbox-2.0.24-bundle.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
